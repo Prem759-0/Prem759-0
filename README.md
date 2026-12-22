@@ -154,7 +154,12 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Prem759-0&theme=tokyo-night&hide_border=true&area=true" />
+<div align="center">
+  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
+    <img src="https://workers.dev" alt="Prem's GitHub Activity Graph" />
+  </a>
+</div>
+
 
 </div>
 
